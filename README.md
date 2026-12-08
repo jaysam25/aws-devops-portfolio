@@ -34,7 +34,6 @@ NACLs
 Elastic IP
 CloudWatch
 Portfolio Projects
-
 Project	Description
 
 
@@ -42,28 +41,10 @@ Project          	Description
 EC2 Website Hosting            Hosted a website on Ubuntu Linux using Nginx and AWS EC2
 EBS & Snapshots	               Demonstrated persistent storage and backup/recovery using EBS snapshots
 IAM Fundamentals	       Managed AWS users, groups, permissions, and security concepts
-S3 Static Website Hosting       Hosted a static website directly from Amazon S3
-VPC Networking	               Learned networking concepts including subnets, route tables, and gateways
+S3 Static Website Hosting       Hosted a static website directly from Amazon VPC Networkin Learned networking concepts including subnets, route tables, and gateways
 CloudWatch Monitoring	       Configured monitoring and CPU alarms for AWS resources
 Elastic IP	               Configured a persistent public IP for an EC2 instance
 Terraform S3 Deployment        Created and destroyed AWS infrastructure using Terraform
-
-
-
-
-
-AWS Projects
-EC2 Website Hosting
-EBS and Snapshots
-IAM Fundamentals
-S3 Static Website Hosting
-VPC Networking
-CloudWatch Monitoring
-Elastic IP
-Terraform S3 Deployment
-
-
-
 
 
 
